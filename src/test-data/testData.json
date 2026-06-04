@@ -1,0 +1,74 @@
+{
+  "validUsers": [
+    {
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+    {
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+    {
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedResult": "locked"
+    },
+    {
+      "username": "invalid_user",
+      "password": "wrong_password",
+      "expectedResult": "invalid_credentials"
+    }
+  ],
+  "checkoutData": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "postalCode": "12345"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "postalCode": "54321"
+    },
+    {
+      "firstName": "O'Brien",
+      "lastName": "García",
+      "postalCode": "99999"
+    }
+  ],
+  "products": [
+    {
+      "name": "Sauce Labs Backpack",
+      "price": 29.99
+    },
+    {
+      "name": "Sauce Labs Bike Light",
+      "price": 9.99
+    },
+    {
+      "name": "Sauce Labs Bolt T-Shirt",
+      "price": 15.99
+    },
+    {
+      "name": "Sauce Labs Fleece Jacket",
+      "price": 49.99
+    },
+    {
+      "name": "Sauce Labs Onesie",
+      "price": 7.99
+    },
+    {
+      "name": "Test.allTheThings() T-Shirt (Red)",
+      "price": 15.99
+    }
+  ]
+}
